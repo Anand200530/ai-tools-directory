@@ -1,5 +1,6 @@
 // AI Tools Hub - Working JavaScript
 const tools = [
+    {"id":109,"name":"LobbyClip","category":"video","icon":"LC","description":"Creates short AI duo videos from two photos of friends, couples or pets. Paid one-time credits from $4.99; limited Google-sign-in trial has time-window, capacity and availability conditions.","pricing":"Paid","featured":false,"new":false,"url":"https://www.lobbyclip.com/","features":["Two-photo duo videos","1-15 second MP4","480p / 720p","No subscription"]},
     {id: 1, name: "Midjourney", category: "image", icon: "🎨", description: "AI image generation tool for stunning artistic visuals.", pricing: "Freemium", featured: true, url: "https://www.midjourney.com"},
     {id: 2, name: "DALL-E 3", category: "image", icon: "🖼️", description: "OpenAI's text-to-image generation model.", pricing: "Paid", featured: true, url: "https://openai.com/dall-e-3"},
     {id: 3, name: "Stable Diffusion 3", category: "image", icon: "✨", description: "Open-source AI image generation model with improved quality.", pricing: "Free", featured: true, url: "https://stability.ai/stable-diffusion"},
